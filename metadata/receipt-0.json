@@ -1,0 +1,19 @@
+{
+  "name": "Recibo de pago #0",
+  "description": "Comprobante de un pago realizado en la pasarela CertiChain.",
+  "image": "ipfs://bafkreicrhfo3ulpfwnqzuv6mfhdjecgxbvqtrura3fyu6e264wvvp6nx74",
+  "attributes": [
+    {
+      "trait_type": "Token de pago",
+      "value": "CCT"
+    },
+    {
+      "trait_type": "Red",
+      "value": "Base Sepolia"
+    },
+    {
+      "trait_type": "Monto",
+      "value": "10"
+    }
+  ]
+}
