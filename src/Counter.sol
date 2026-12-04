@@ -16,7 +16,7 @@ contract Counter {
         owner = msg.sender;
     }
 
-    function setNumber(uint256 newNumber) public {
+    function setNumber(uint256 newNumber) external {
         if (msg.sender != owner) {
             revert NotOwner(msg.sender);
         }
@@ -27,7 +27,7 @@ contract Counter {
         emit NumberSet(msg.sender, oldValue, newNumber);
     }
 
-    function increment() public {
+    function increment() external {
         uint256 current = number;
 
         if (current >= MAX_NUMBER) {
