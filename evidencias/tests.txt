@@ -1,0 +1,74 @@
+No files changed, compilation skipped
+
+Ran 1 test for test/VulnerableVault.t.sol:VulnerableVaultTest
+[PASS] test_ReentrancyAttackIsBlocked() (gas: 101592)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 28.38ms (1.42ms CPU time)
+
+Ran 7 tests for test/PagoToken.t.sol:PagoTokenTest
+[PASS] testFuzz_Transfer(uint256) (runs: 256, μ: 66659, ~: 67459)
+[PASS] test_ApproveAndTransferFrom() (gas: 132955)
+[PASS] test_EmitsTransferEvent() (gas: 66507)
+[PASS] test_InitialSupplyGoesToOwner() (gas: 22734)
+[PASS] test_Permit() (gas: 113960)
+[PASS] test_SupplyRemainsFixedAfterTransfer() (gas: 66830)
+[PASS] test_TransferRevertsIfInsufficientBalance() (gas: 38038)
+Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 39.82ms (23.28ms CPU time)
+
+Ran 20 tests for test/PaymentGateway.t.sol:PaymentGatewayTest
+[PASS] testFuzz_pay_splitsAmountExactly(uint256,uint16) (runs: 256, μ: 421625, ~: 426622)
+[PASS] testFuzz_withdraw_onlyOwnBalance(address) (runs: 256, μ: 312890, ~: 312890)
+[PASS] test_RevertWhen_InsufficientAllowance() (gas: 116664)
+[PASS] test_RevertWhen_OrderAlreadyPaid() (gas: 318491)
+[PASS] test_RevertWhen_ZeroAmount() (gas: 42787)
+[PASS] test_constructorRevertsWithFeeAboveMaximum() (gas: 209280)
+[PASS] test_constructorRevertsWithZeroReceipt() (gas: 206280)
+[PASS] test_constructorRevertsWithZeroToken() (gas: 206190)
+[PASS] test_payRevertsWithZeroMerchant() (gas: 93244)
+[PASS] test_payWithPermit_expiredSignatureAndNoAllowance() (gas: 352901)
+[PASS] test_payWithPermit_validSignature() (gas: 513966)
+[PASS] test_pay_creditsMerchantAndMintsReceipt() (gas: 313382)
+[PASS] test_pay_emitsPaymentReceived() (gas: 286073)
+[PASS] test_pay_revertsWhenPaused() (gas: 121069)
+[PASS] test_setFeeBps_revertsAboveMaximum() (gas: 34956)
+[PASS] test_setFeeBps_revertsForNonOwner() (gas: 34903)
+[PASS] test_unpause() (gas: 79375)
+[PASS] test_withdrawFeesRevertsWithZeroAddress() (gas: 39583)
+[PASS] test_withdrawFees_transfersAccruedFees() (gas: 336630)
+[PASS] test_withdraw_transfersMerchantBalance() (gas: 390451)
+Suite result: ok. 20 passed; 0 failed; 0 skipped; finished in 88.04ms (116.96ms CPU time)
+
+Ran 5 tests for test/Counter.t.sol:CounterTest
+[PASS] testFuzz_SetNumber(uint256) (runs: 256, μ: 52739, ~: 53454)
+[PASS] test_Emits_NumberSet() (gas: 55109)
+[PASS] test_Increment() (gas: 53334)
+[PASS] test_Increment_RevertsAtMax() (gas: 77747)
+[PASS] test_SetNumber_RevertsIfNotOwner() (gas: 32630)
+Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 204.83ms (182.90ms CPU time)
+
+Ran 4 tests for test/PaymentReceipt.t.sol:PaymentReceiptTest
+[PASS] testFuzz_IdsAreSequential(uint8) (runs: 256, μ: 6470533, ~: 893221)
+[PASS] test_GatewayMintsReceipt() (gas: 211188)
+[PASS] test_RevertWhen_NonMinterMints() (gas: 35280)
+[PASS] test_RevertWhen_NonOwnerSetsMinter() (gas: 35407)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 248.76ms (226.49ms CPU time)
+
+Ran 1 test for test/PaymentGateway.invariant.t.sol:PaymentGatewayInvariantTest
+[PASS]
+PaymentGatewayInvariantTest invariants:
+[PASS] invariant_balanceMatchesAccounting
+[PASS] invariant_solvent
+ PaymentGatewayInvariantTest invariants (runs: 64, calls: 3200, reverts: 0)
+
+╭----------------+--------------+-------+---------+----------╮
+| Contract       | Selector     | Calls | Reverts | Discards |
++============================================================+
+| GatewayHandler | pay          | 1073  | 0       | 0        |
+|----------------+--------------+-------+---------+----------|
+| GatewayHandler | withdraw     | 1084  | 0       | 0        |
+|----------------+--------------+-------+---------+----------|
+| GatewayHandler | withdrawFees | 1043  | 0       | 0        |
+╰----------------+--------------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 609.69ms (579.68ms CPU time)
+
+Ran 6 test suites in 613.35ms (1.22s CPU time): 38 tests passed, 0 failed, 0 skipped (38 total tests)

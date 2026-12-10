@@ -1,0 +1,45 @@
+Compiling 1 files with Solc 0.8.24
+Solc 0.8.24 finished in 149.92ms
+Compiler run successful!
+{"timestamp":1796874083,"event":"failure","invariant":"invariant_solvent","target":"test/PaymentGateway.invariant.t.sol:PaymentGatewayInvariantTest","reason":"assertion failed: 782044483181 != 801595595260"}
+
+Ran 1 test for test/PaymentGateway.invariant.t.sol:PaymentGatewayInvariantTest
+[FAIL: assertion failed: 40 != 41] invariant_solvent
+	[Sequence] (original: 4, shrunk: 1)
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/handlers/GatewayHandler.sol:GatewayHandler]0xc7183455a4C133Ae270771860664b6B7ec320bB1 calldata=pay(uint256,uint256,uint256) args=[0, 0, 40]
+
+PaymentGatewayInvariantTest invariants: 1/2 invariants broken
+[PASS] invariant_balanceMatchesAccounting
+[FAIL: assertion failed: 40 != 41] invariant_solvent
+ PaymentGatewayInvariantTest invariants (runs: 64, calls: 3200, reverts: 219)
+
+╭----------------+--------------+-------+---------+----------╮
+| Contract       | Selector     | Calls | Reverts | Discards |
++============================================================+
+| GatewayHandler | pay          | 1049  | 0       | 0        |
+|----------------+--------------+-------+---------+----------|
+| GatewayHandler | withdraw     | 1074  | 213     | 0        |
+|----------------+--------------+-------+---------+----------|
+| GatewayHandler | withdrawFees | 1077  | 6       | 0        |
+╰----------------+--------------+-------+---------+----------╯
+
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 315.86ms (313.69ms CPU time)
+
+Ran 1 test suite in 317.36ms (315.86ms CPU time): 0 tests passed, 1 failed, 0 skipped (1 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/PaymentGateway.invariant.t.sol:PaymentGatewayInvariantTest
+[FAIL: assertion failed: 40 != 41] invariant_solvent
+	[Sequence] (original: 4, shrunk: 1)
+		sender=0x1804c8AB1F12E6bbf3894d4083f33e07309d1f38 addr=[test/handlers/GatewayHandler.sol:GatewayHandler]0xc7183455a4C133Ae270771860664b6B7ec320bB1 calldata=pay(uint256,uint256,uint256) args=[0, 0, 40]
+
+PaymentGatewayInvariantTest invariants: 1/2 invariants broken
+[PASS] invariant_balanceMatchesAccounting
+[FAIL: assertion failed: 40 != 41] invariant_solvent
+ PaymentGatewayInvariantTest invariants (runs: 64, calls: 3200, reverts: 219)
+
+Encountered a total of 1 failing tests, 0 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 1 failed test
+
+Fuzz seed: 0x2416fc527e262e208b76195705af8a83061499fa281edba1e3d3dffe451fef9a (use `--fuzz-seed` to reproduce)
